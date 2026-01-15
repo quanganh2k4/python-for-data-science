@@ -9,8 +9,8 @@ We analyze two versions of an ad (**Ad A** and **Ad B**) across different platfo
 **Instructor:** ThS. Ha Van Thao  
 **Class:** 22TTH - Faculty of Mathematics and Computer Science
 
-| Student ID | Name | Role |
-| :--- | :--- | :--- |
+| Student ID | Name |
+| :--- | :--- |
 | **22110023** | Lam Gia Bao |
 | **22110008** | Tran Duy An |
 | **22110014** | Dau Quang Anh |
@@ -37,7 +37,3 @@ Based on our analysis, here are the conclusions:
     * **Ad A** generally performs better and receives more clicks than **Ad B** on most days of the week (except Tuesday).
     * Specifically, Ad A has a higher Click-Through Rate (CTR).
 3.  **Business Recommendation:** The retailer should prioritize **Ad A** for their campaigns and focus their budget on **Facebook** to maximize reach and efficiency.
-
----
-### 7. Acknowledgements
-Special thanks to our instructor, **ThS. Ha Van Thao**, for guiding us through this project.
