@@ -1,14 +1,10 @@
 # Ad Clicks A/B Testing Analysis
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?style=flat&logo=python)
-![Data Analysis](https://img.shields.io/badge/Data-Analysis-Pandas%20%7C%20Seaborn-green)
-![Status](https://img.shields.io/badge/Status-Completed-success)
-
 > **[Click here to jump to the English Version](#english-version)**
 
 ---
 
-# 🇻🇳 PHẦN 1: TIẾNG VIỆT
+# 🇻🇳 TIẾNG VIỆT
 
 ## 1. Tổng quan dự án
 Dự án này ứng dụng phương pháp **A/B Testing** và phân tích thống kê để đánh giá hiệu quả của các chiến dịch quảng cáo cho một cửa hàng bán giày trực tuyến giả định là **ShoeFly**.
@@ -53,7 +49,7 @@ Dựa trên quá trình phân tích, nhóm đã rút ra các kết luận sau:
 <br>
 
 <a name="english-version"></a>
-# 🇬🇧 PART 2: ENGLISH VERSION
+# 🇬🇧 ENGLISH VERSION
 
 ## 1. Project Overview
 This mini-project applies **A/B Testing** and statistical analysis to evaluate the effectiveness of advertisement campaigns for a fictional online shoe retailer named **ShoeFly**. 
